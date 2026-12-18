@@ -31,3 +31,9 @@
 | デッドコード検出 | vulture |
 | import 依存ルールの強制 | import-linter |
 | テスト / Property-based テスト | pytest / Hypothesis |
+
+### Optional
+
+| 用途 | ツール |
+| --- | --- |
+| Result 型によるエラーハンドリング | [dry-python/returns](https://github.com/dry-python/returns) |
