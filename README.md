@@ -14,6 +14,8 @@
 
 原則 Functional Programming。
 
+- 参考: [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/)
+
 ## TypeScript
 
 | 用途 | ツール |
