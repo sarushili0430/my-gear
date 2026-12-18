@@ -10,3 +10,4 @@
 | UI | React |
 | UI コンポーネント | shadcn/ui |
 | コンポーネントカタログ | Storybook |
+| Lint / Format | Oxlint / Oxfmt |
