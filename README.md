@@ -44,6 +44,7 @@
 | --- | --- |
 | パッケージ・環境管理 | uv |
 | Web API | FastAPI |
+| Lint / Format | Ruff |
 | 型チェック | ty（mypy） |
 | デッドコード検出 | vulture |
 | import 依存ルールの強制 | import-linter |
