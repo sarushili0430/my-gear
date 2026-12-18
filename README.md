@@ -10,6 +10,10 @@
 - MVC + Service + Repository
 - Hexagonal Architecture（Port-Adapter パターン）
 
+## コーディングスタイル
+
+原則 Functional Programming。
+
 ## TypeScript
 
 | 用途 | ツール |
