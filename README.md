@@ -10,6 +10,7 @@
 | UI | React |
 | UI コンポーネント | shadcn/ui |
 | コンポーネントカタログ | Storybook |
+| Web API | Hono |
 | Lint / Format | Oxlint / Oxfmt |
 | デッドコード・コード品質解析 | fallow |
 | テスト / Property-based テスト | Vitest / fast-check |
