@@ -11,3 +11,4 @@
 | UI コンポーネント | shadcn/ui |
 | コンポーネントカタログ | Storybook |
 | Lint / Format | Oxlint / Oxfmt |
+| デッドコード・コード品質解析 | fallow |
