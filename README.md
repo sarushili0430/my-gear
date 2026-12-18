@@ -21,3 +21,4 @@
 | パッケージ・環境管理 | uv |
 | Web API | FastAPI |
 | 型チェック | ty（mypy） |
+| デッドコード検出 | vulture |
