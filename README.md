@@ -13,3 +13,9 @@
 | Lint / Format | Oxlint / Oxfmt |
 | デッドコード・コード品質解析 | fallow |
 | テスト / Property-based テスト | Vitest / fast-check |
+
+## Python
+
+| 用途 | ツール |
+| --- | --- |
+| パッケージ・環境管理 | uv |
