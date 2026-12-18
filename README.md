@@ -62,3 +62,4 @@
 | --- | --- |
 | pstack |  |
 | [Vercel React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | React / Next.js のパフォーマンス（57 ルール・8 カテゴリ） |
+| [Vercel Composition Patterns](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) |  |
