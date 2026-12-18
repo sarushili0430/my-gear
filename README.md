@@ -2,6 +2,14 @@
 
 普段使いの技術スタック。
 
+## 設計思想
+
+状況に応じて次のアーキテクチャを使い分ける。
+
+- Clean Architecture × DDD
+- MVC + Service + Repository
+- Hexagonal Architecture（Port-Adapter パターン）
+
 ## TypeScript
 
 | 用途 | ツール |
