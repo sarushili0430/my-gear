@@ -55,3 +55,9 @@
 | 用途 | ツール |
 | --- | --- |
 | Result 型によるエラーハンドリング | [dry-python/returns](https://github.com/dry-python/returns) |
+
+## Skills
+
+| Skill | 内容 |
+| --- | --- |
+| pstack |  |
