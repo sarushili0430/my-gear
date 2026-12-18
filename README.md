@@ -8,3 +8,4 @@
 | --- | --- |
 | パッケージ管理 | pnpm |
 | UI | React |
+| UI コンポーネント | shadcn/ui |
