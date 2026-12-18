@@ -22,3 +22,4 @@
 | Web API | FastAPI |
 | 型チェック | ty（mypy） |
 | デッドコード検出 | vulture |
+| import 依存ルールの強制 | import-linter |
