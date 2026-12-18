@@ -15,6 +15,12 @@
 | デッドコード・コード品質解析 | fallow |
 | テスト / Property-based テスト | Vitest / fast-check |
 
+### Optional
+
+| 用途 | ツール |
+| --- | --- |
+| Result 型によるエラーハンドリング | neverthrow / @praha/byethrow |
+
 ## Python
 
 | 用途 | ツール |
