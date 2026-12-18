@@ -12,3 +12,4 @@
 | コンポーネントカタログ | Storybook |
 | Lint / Format | Oxlint / Oxfmt |
 | デッドコード・コード品質解析 | fallow |
+| テスト / Property-based テスト | Vitest / fast-check |
