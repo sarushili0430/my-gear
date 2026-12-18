@@ -10,6 +10,8 @@
 - MVC + Service + Repository
 - Hexagonal Architecture（Port-Adapter パターン）
 
+その他、フロントエンドでは [Feature-Sliced Design](https://feature-sliced.design/) を使ったこともある。
+
 ## コーディングスタイル
 
 原則 Functional Programming。
