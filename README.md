@@ -34,6 +34,7 @@
 | 用途 | ツール |
 | --- | --- |
 | Result 型によるエラーハンドリング | neverthrow / @praha/byethrow |
+| がっつり FP するなら | Effect（effect-ts） |
 
 ## Python
 
