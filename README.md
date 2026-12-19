@@ -24,6 +24,7 @@
 | --- | --- |
 | パッケージ管理 | pnpm |
 | UI | React |
+| FE フレームワーク | TanStack Start / Next.js |
 | UI コンポーネント | shadcn/ui |
 | コンポーネントカタログ | Storybook |
 | Web API | Hono |
