@@ -25,6 +25,7 @@
 | パッケージ管理 | pnpm |
 | UI | React |
 | FE フレームワーク | TanStack Start / Next.js |
+| Router | React Router |
 | API クライアント（データフェッチ） | TanStack Query / SWR |
 | UI コンポーネント | shadcn/ui |
 | コンポーネントカタログ | Storybook |
