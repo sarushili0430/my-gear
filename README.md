@@ -27,6 +27,7 @@
 | FE フレームワーク | TanStack Start / Next.js |
 | Router | React Router |
 | API クライアント（データフェッチ） | TanStack Query / SWR |
+| API クライアント生成 | Orval |
 | UI コンポーネント | shadcn/ui |
 | コンポーネントカタログ | Storybook |
 | Web API | Hono |
